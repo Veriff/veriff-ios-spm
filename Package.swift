@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [],
     targets: [
         .binaryTarget(name: "Veriff",
-                      url: "https://cdn.veriff.me/ios/com/veriff/veriffsdk/14.0.2/veriffsdk-14.0.2.zip",
-                      checksum: "8d08466e8317a79e1e7166e6fa1666612d332dafa61d9c39b0cb507dc807833a"),
+                      url: "https://cdn.veriff.me/ios/com/veriff/veriffsdk/14.1.0/veriffsdk-14.1.0.zip",
+                      checksum: "d2f6046501e3b182d1d7262d53f7ad9d4935ea5db6a6f11ee6bae59e8121c1ff"),
     ]
 )
